@@ -27,6 +27,8 @@ Pour vérifier le site, j’ai lancé le navigateur en ligne de commande `links`
 ### Capture avec Wireshark
 
 Afin de comprendre ce qui se passait, j’ai relancé `links http://www.woodytoys.lab` tout en capturant le trafic entre le switch et le PC du directeur avec Wireshark. L’analyse du flux TCP montre que le serveur cherche un fichier `index.html` inexistant et renvoie donc une erreur.
+<img width="574" height="366" alt="Capture d&#39;écran 2026-01-14 212154" src="https://github.com/user-attachments/assets/55057853-b769-4e76-b58f-3f5e8a84de99" />
+
 
 ### Vérification des ports avec `netstat`
 
