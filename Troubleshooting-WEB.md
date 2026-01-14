@@ -1,8 +1,4 @@
 
-<img width="472" height="52" alt="Capture d&#39;écran 2026-01-14 211341" src="https://github.com/user-attachments/assets/a30f0fa0-d45f-46aa-8bc1-7386fbf8464c" />
-<img width="1192" height="662" alt="Capture d&#39;écran 2026-01-14 211354" src="https://github.com/user-attachments/assets/24f4272a-2bdf-4433-896a-8227545013fd" />
-<img width="514" height="58" alt="Capture d&#39;écran 2026-01-14 211404" src="https://github.com/user-attachments/assets/62665bac-862a-4b75-abf5-2b179bbd8097" />
-<img width="1072" height="376" alt="Capture d&#39;écran 2026-01-14 211419" src="https://github.com/user-attachments/assets/1de025b6-b3fe-47cf-ba85-7aee4d3921ba" />
 # Troubleshooting WEB
 
 - **Auteur :** Da Silva Marques Lukas
@@ -19,6 +15,12 @@ Notre client WoodyToys nous a signalé que le site web principal ne s’affichai
 ### Test avec la commande `links`
 
 Pour vérifier le site, j’ai lancé le navigateur en ligne de commande `links`. En saisissant `www.woodytoys.lab`, j’obtenais une erreur 404. En revanche, `blog.woodytoys.lab` s’affichait normalement. Cela montrait que le serveur répondait mais pas pour la bonne URL.
+
+
+<img width="472" height="52" alt="Capture d&#39;écran 2026-01-14 211341" src="https://github.com/user-attachments/assets/a30f0fa0-d45f-46aa-8bc1-7386fbf8464c" />
+<img width="1192" height="662" alt="Capture d&#39;écran 2026-01-14 211354" src="https://github.com/user-attachments/assets/24f4272a-2bdf-4433-896a-8227545013fd" />
+<img width="514" height="58" alt="Capture d&#39;écran 2026-01-14 211404" src="https://github.com/user-attachments/assets/62665bac-862a-4b75-abf5-2b179bbd8097" />
+<img width="1072" height="376" alt="Capture d&#39;écran 2026-01-14 211419" src="https://github.com/user-attachments/assets/1de025b6-b3fe-47cf-ba85-7aee4d3921ba" />
 
 
 
