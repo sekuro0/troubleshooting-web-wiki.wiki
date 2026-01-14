@@ -21,7 +21,8 @@ Pour vérifier le site, j’ai lancé le navigateur en ligne de commande `links`
 <img width="572" height="374" alt="Capture d&#39;écran 2026-01-14 212226" src="https://github.com/user-attachments/assets/4dc2307b-66ed-4b97-9f30-74ef72377c61" />
 
 <img width="514" height="58" alt="Capture d&#39;écran 2026-01-14 211404" src="https://github.com/user-attachments/assets/62665bac-862a-4b75-abf5-2b179bbd8097" />
-<img width="1072" height="376" alt="Capture d&#39;écran 2026-01-14 211419" src="https://github.com/user-attachments/assets/1de025b6-b3fe-47cf-ba85-7aee4d3921ba" />
+<img width="570" height="192" alt="Capture d&#39;écran 2026-01-14 212307" src="https://github.com/user-attachments/assets/080adec2-7f9f-467d-9ec6-01db35323fcd" />
+
 
 
 
