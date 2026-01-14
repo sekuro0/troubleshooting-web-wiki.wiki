@@ -40,12 +40,12 @@ Pour m’assurer que le serveur web écoute bien, j’ai exécuté `netstat -ptn
 ## 3. Diagnostic
 
 Les indices précédents pointent vers une page d’index mal déclarée plutôt qu’un souci de port. J’ai édité le fichier de configuration `/etc/apache2/sites-available/www-woodytoys-lab.conf` avec nano et constaté que la directive `DirectoryIndex` indiquait `home.html` au lieu de `index.html`. Dans le dossier `/var/www/html/www`, le seul fichier présent était `index.html`. Il s’agissait donc simplement d’un mauvais chemin.
-<img width="1198" height="630" alt="Capture d&#39;écran 2026-01-14 211531" src="https://github.com/user-attachments/assets/bd7ca985-6f66-4470-9e8c-af6cf37925ce" />
-<img width="784" height="170" alt="Capture d&#39;écran 2026-01-14 211543" src="https://github.com/user-attachments/assets/2188e464-ad2e-4acc-99d6-b4e7a558ef07" />
-<img width="1152" height="682" alt="Capture d&#39;écran 2026-01-14 211600" src="https://github.com/user-attachments/assets/68212b5a-caa3-4aba-87d2-aa7df24bdac5" />
-<img width="1092" height="566" alt="Capture d&#39;écran 2026-01-14 211608" src="https://github.com/user-attachments/assets/eaeebb46-a100-4212-8b32-26e6deaaa3cc" />
+<img width="574" height="312" alt="Capture d&#39;écran 2026-01-14 212515" src="https://github.com/user-attachments/assets/791ef2a6-5a20-49e2-b832-f588eb52d206" />
 
+<img width="784" height="170" alt="Capture d&#39;écran 2026-01-14 211543" src="https://github.com/user-attachments/assets/2188e464-ad2e-4acc-99d6-b4e7a558ef07" />
 
 ## 4. Solution proposée
 
 J’ai modifié la directive pour utiliser `index.html` et redémarré Apache. Après cette modification, l’exécution de `links http://www.woodytoys.lab` affiche correctement la page d’accueil, preuve que l’erreur provenait uniquement du mauvais nom de fichier dans la configuration.
+<img width="568" height="338" alt="Capture d&#39;écran 2026-01-14 212527" src="https://github.com/user-attachments/assets/674bec84-2c6b-45be-8c73-b91eaa91021d" />
+<img width="564" height="262" alt="Capture d&#39;écran 2026-01-14 212536" src="https://github.com/user-attachments/assets/3c5ccba1-0ae0-4728-afc7-520bb2aa49ba" />
