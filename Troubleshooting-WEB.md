@@ -4,7 +4,7 @@
 - **Auteur :** Da Silva Marques Lukas
 - **Date :** 14‑01‑2026
 - **Situation :** 2
-- **IAGs :** Aucun
+- **IAGs :** Mise en forme et aide pour troubleshooting
 
 ## 1. Signalement du problème
 
