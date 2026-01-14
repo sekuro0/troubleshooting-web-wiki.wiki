@@ -1,7 +1,7 @@
 # Troubleshooting WEB
 
-- **Auteur :** à personnaliser (remplacez par votre nom)
-- **Date :** 18‑12‑2025
+- **Auteur : Da Silva Marques Lukas
+- **Date :** 14‑01‑2026
 - **Situation :** 2
 - **IAGs :** Aucun
 
