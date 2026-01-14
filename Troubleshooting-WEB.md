@@ -1,4 +1,4 @@
-# Dépannage DNS
+# Troubleshooting WEB
 
 - **Auteur :** à personnaliser (remplacez par votre nom)
 - **Date :** 18‑12‑2025
