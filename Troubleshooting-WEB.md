@@ -14,10 +14,7 @@ Notre client WoodyToys nous a signalé que le site web principal ne s’affichai
 ### Test avec la commande `links`
 
 Pour vérifier le site, j’ai lancé le navigateur en ligne de commande `links`. En saisissant `www.woodytoys.lab`, j’obtenais une erreur 404. En revanche, `blog.woodytoys.lab` s’affichait normalement. Cela montrait que le serveur répondait mais pas pour la bonne URL.
-<img width="1244" height="888" alt="Capture_decran_2025-05-26_122622" src="https://github.com/user-attachments/assets/dbb56cbf-0a04-479d-b716-53296e5cabaa" />
-<img width="1252" height="863" alt="Capture_decran_2025-05-26_122601" src="https://github.com/user-attachments/assets/969856d1-253f-4e02-891a-4b59f5222e64" />
-<img width="1194" height="813" alt="Capture_decran_2025-05-26_122543" src="https://github.com/user-attachments/assets/e293e395-a524-41c1-b07a-bb07e12b3736" />
-<img width="1229" height="804" alt="Capture_decran_2025-05-26_122513" src="https://github.com/user-attachments/assets/dedc63fd-a54d-46c3-a7f1-6b77d4e3a70c" />
+
 
 
 ### Capture avec Wireshark
