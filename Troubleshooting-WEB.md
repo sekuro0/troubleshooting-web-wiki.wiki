@@ -1,6 +1,6 @@
 # Troubleshooting WEB
 
-- **Auteur : Da Silva Marques Lukas
+- **Auteur :** Da Silva Marques Lukas
 - **Date :** 14‑01‑2026
 - **Situation :** 2
 - **IAGs :** Aucun
